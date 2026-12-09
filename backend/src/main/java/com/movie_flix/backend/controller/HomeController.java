@@ -12,4 +12,10 @@ public class HomeController {
     public String home() {
         return "Hello World!";
     }
-}
+
+    @GetMapping("/hello")
+        public String fighter() {
+            return "Fighter";
+        }
+
+    }
